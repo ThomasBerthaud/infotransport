@@ -230,7 +230,7 @@ npm start
 
 `npm start` sert le build de production. `PORT`, `DATA_DIR`, `PRIM_API_KEY` et `LOG_LEVEL` (`debug`, `info` par défaut, `warn`, `error`, `silent`) sont configurables par environnement ; `.env` est chargé au démarrage local. Les requêtes HTTP et le détail de chaque collecte ne sont journalisés qu’en `debug`.
 
-La CI (`.github/workflows/check.yaml`, lue par Gitea Actions comme par GitHub Actions) exécute lint, format, tests et build. Renovate (`renovate.json`) propose chaque lundi les mises à jour de dépendances, groupées pour les outils de développement.
+La CI (`.github/workflows/check.yaml`, lue par Gitea Actions comme par GitHub Actions) exécute lint, format, tests et build.
 
 Documentation du dépôt : [ARCHITECTURE.md](ARCHITECTURE.md) (choix techniques et organisation du code), [PRODUCT.md](PRODUCT.md) (finalité, principes et décisions ouvertes), [UI-BRIEF.md](UI-BRIEF.md) (exigences par écran), [DESIGN.md](DESIGN.md) (système visuel). Le code source est en TypeScript strict ; seuls les builds produisent du JavaScript. React et l'admin sont compilés avec Vite ; aucun serveur Vite n'est requis en production.
 
